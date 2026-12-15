@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Báo cáo quyên góp – Bát Cơm Nhân Ái | The Bowl For Love Manila</title>
+<meta name="description" content="Báo cáo công khai quyên góp hỗ trợ bà con vụ cháy tại Quezon / Manila – Bát Cơm Nhân Ái, The Bowl For Love.">
+<meta property="og:title" content="Báo cáo quyên góp – Bát Cơm Nhân Ái | The Bowl For Love Manila">
+<meta property="og:description" content="Cảm ơn quý ân nhân đã chung tay trao yêu thương. Tổng đã ghi nhận: 62.659.000 ₫ — 67 lượt ủng hộ.">
+<style>
+:root {
+  --bg:#0a0305; --card1:rgba(44,8,16,.92); --card2:rgba(14,3,7,.95);
+  --text:#fff5f7; --muted:#f3aeb9; --line:rgba(255,60,90,.55);
+  --eqvn-dam:#8c0007; --eqvn-do:#a80810; --eqvn-sang:#c20811;
+  --neon:#ff2d55; --neon-nhat:#ff6b8a; --gold:#ffb703; --radius:18px;
+}
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body {
+  margin:0; min-height:100vh; color:var(--text);
+  font-family:"Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+  background:
+    radial-gradient(circle at 50% -10%, rgba(168,8,16,.65), transparent 42%),
+    radial-gradient(circle at 100% 32%, rgba(255,30,60,.17), transparent 36%),
+    radial-gradient(circle at 0% 76%, rgba(140,0,7,.4), transparent 42%),
+    linear-gradient(180deg,#15040a 0%,#080203 55%,#120307 100%);
+  background-attachment:fixed;
+}
+a { color:var(--neon-nhat); }
+header {
+  text-align:center; padding:34px 20px 26px;
+  border-bottom:1px solid rgba(255,60,90,.35);
+  background:linear-gradient(180deg, rgba(140,0,7,.38), rgba(10,3,5,.08));
+}
+header .wrap, main { max-width:1180px; margin:0 auto; }
+.kicker { color:var(--gold); font-size:12px; letter-spacing:2px; text-transform:uppercase; }
+header h1 {
+  margin:8px 0 10px; font-size:clamp(22px,4vw,36px); letter-spacing:.5px;
+  text-transform:uppercase; color:#fff;
+  text-shadow:0 0 6px #fff,0 0 18px var(--neon),0 0 42px var(--eqvn-do),0 0 72px var(--eqvn-dam);
+}
+header p { margin:0 auto; max-width:780px; font-size:14px; line-height:1.6; color:#ffd7de; }
+.divider { display:inline-block; width:72%; max-width:540px; height:2px; margin:16px auto 0;
+  background:linear-gradient(90deg,transparent,#fff,var(--neon),#fff,transparent);
+  box-shadow:0 0 16px var(--neon); }
+.actions { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin-top:18px; }
+.btn {
+  display:inline-flex; align-items:center; gap:6px; padding:10px 18px; border-radius:999px;
+  color:#fff; text-decoration:none; font-size:13px; font-weight:700;
+  background:linear-gradient(135deg,#ff1e3c,#8c0007);
+  border:1px solid rgba(255,255,255,.75);
+  box-shadow:0 0 12px rgba(255,45,85,.85),0 0 28px rgba(168,8,16,.65);
+  text-shadow:0 0 8px #fff; cursor:pointer;
+}
+.btn.gold { background:linear-gradient(135deg,#ffb703,#b35c00); box-shadow:0 0 12px rgba(255,183,3,.7),0 0 26px rgba(140,0,7,.6); }
+.btn:hover { filter:brightness(1.15); }
+main { padding:24px 18px 48px; }
+.kpi { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:14px; margin-bottom:22px; }
+.box, .card {
+  background:linear-gradient(180deg,var(--card1),var(--card2));
+  border:1.5px solid rgba(255,86,110,.92); border-radius:var(--radius);
+  box-shadow:0 0 0 1px rgba(255,255,255,.25),0 0 16px rgba(255,45,85,.62),
+    0 0 42px rgba(168,8,16,.42),inset 0 0 22px rgba(255,45,85,.13);
+}
+.box { padding:16px 14px; text-align:center; }
+.box .label { font-size:11px; letter-spacing:.5px; text-transform:uppercase; color:#ffa7b6; margin-bottom:8px; }
+.box .num { font-size:22px; font-weight:800; color:#fff; text-shadow:0 0 8px #ff4d6d,0 0 22px #ff1e3c,0 0 38px #a80810; }
+.box .sub { font-size:11px; color:var(--muted); margin-top:5px; }
+.box.warn-box { border-color:rgba(255,183,3,.85); box-shadow:0 0 16px rgba(255,183,3,.35),inset 0 0 20px rgba(255,183,3,.08); }
+.card { padding:20px; margin-bottom:20px; }
+h2 { margin:0 0 14px; font-size:19px; color:#fff; text-shadow:0 0 10px rgba(255,45,85,.8); }
+h2 .ico { color:var(--gold); }
+p.lead { color:#ffd7de; line-height:1.65; font-size:14px; margin:0 0 12px; }
+.tier { margin:12px 0; }
+.tier-head { display:flex; justify-content:space-between; gap:10px; font-size:13px; color:#ffe3e8; margin-bottom:5px; }
+.tier-head b { color:#fff; font-weight:700; }
+.bar { height:10px; background:rgba(255,255,255,.08); border-radius:999px; overflow:hidden; border:1px solid rgba(255,60,90,.25); }
+.bar-fill { height:100%; border-radius:999px; background:linear-gradient(90deg,var(--gold),var(--neon),var(--eqvn-dam)); box-shadow:0 0 12px rgba(255,45,85,.65); }
+.toolbar { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:12px; }
+.toolbar input, .toolbar select {
+  background:rgba(20,5,9,.9); color:var(--text); border:1px solid rgba(255,90,115,.6);
+  border-radius:10px; padding:9px 12px; font-size:13px; min-width:180px;
+}
+.toolbar input:focus, .toolbar select:focus { outline:2px solid rgba(255,45,85,.6); }
+.table-wrap { overflow-x:auto; border:1px solid rgba(255,70,95,.3); border-radius:12px; }
+table { width:100%; border-collapse:collapse; font-size:13px; min-width:720px; }
+thead th {
+  position:sticky; top:0; background:#3a0710; color:#ffd7de; text-align:left;
+  padding:10px; border-bottom:1px solid rgba(255,90,115,.5); white-space:nowrap; font-size:12px;
+}
+tbody td { padding:9px 10px; border-bottom:1px solid rgba(255,70,95,.14); vertical-align:top; }
+tbody tr:nth-child(even) { background:rgba(255,255,255,.022); }
+tbody tr:hover { background:rgba(255,45,85,.09); }
+td.stt { text-align:right; color:var(--muted); width:44px; }
+td.amount { text-align:right; font-weight:700; color:#fff; white-space:nowrap; font-variant-numeric:tabular-nums; }
+td.name { font-family:ui-monospace,Consolas,monospace; color:#ffd7de; white-space:nowrap; }
+tr.warn td { background:rgba(255,183,3,.10); }
+.badge { display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:700; background:rgba(255,183,3,.18); color:var(--gold); border:1px solid rgba(255,183,3,.55); }
+.note { font-size:12px; color:#ffc7d0; line-height:1.6; margin-top:10px; }
+.thanks { font-size:15px; line-height:1.85; color:#fff0f3; }
+.thanks .verse { display:block; margin-top:14px; padding:12px 14px; border-left:3px solid var(--gold); background:rgba(255,183,3,.08); border-radius:0 10px 10px 0; color:#ffe9c2; font-style:italic; }
+.thanks .lang { margin-top:18px; font-size:13px; color:#ffd7de; }
+details summary { cursor:pointer; color:var(--gold); font-weight:700; padding:6px 0; }
+footer { text-align:center; padding:22px 16px 36px; color:#d9a3ad; font-size:12px; border-top:1px solid rgba(255,60,90,.25); }
+.grid2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:16px; }
+ul.clean { margin:0; padding-left:20px; line-height:1.8; color:#ffd7de; font-size:13px; }
+@media (max-width:600px) { .card { padding:14px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="kicker">✝ Bát Cơm Nhân Ái · The Bowl For Love · Manila, Philippines</div>
+    <h1>Báo Cáo Quyên Góp Công Khai</h1>
+    <p>Hỗ trợ bà con vụ cháy tại Quezon / Manila — mỗi bát cơm là một lời chia sẻ yêu thương. Trang được cập nhật lúc 15/12/2026 19:38:51.</p>
+    <div class="divider"></div>
+    <div class="actions">
+      <a class="btn" href="https://docs.google.com/spreadsheets/d/1ATrOB8RyAyNqoCmlWXBRUAtEnmQqRMxk3ofwmY0suG0/edit?usp=drivesdk" target="_blank" rel="noopener">📗 Mở Google Sheet</a>
+      <a class="btn gold" href="https://www.facebook.com/Bowl4love" target="_blank" rel="noopener">❤️ Trang Facebook</a>
+      <button class="btn" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href).then(()=>this.textContent='✅ Đã sao chép')">🔗 Chia sẻ trang</button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="kpi">
+    <div class="box"><div class="label">Tổng chuyển khoản</div><div class="num">62.659.000</div><div class="sub">VND · 67 lượt</div></div>
+    <div class="box"><div class="label">Ân nhân ≥ 2.000.000 đ</div><div class="num">6</div><div class="sub">29.259.000 đ (46,7%)</div></div>
+    <div class="box"><div class="label">Trung bình mỗi lượt</div><div class="num">935.209</div><div class="sub">VND / lượt</div></div>
+    <div class="box warn-box"><div class="label">GCash đang đối chiếu</div><div class="num">47</div><div class="sub">lượt · 61.813 · đơn vị đang xác nhận</div></div>
+  </section>
+
+  <section class="card">
+    <h2><span class="ico">📊</span> Phân bổ theo mức ủng hộ</h2>
+    <p class="lead">Bức tranh cho thấy sự chung tay rộng khắp: nhiều người góp 500.000 đồng và một nhóm nhỏ ân nhân góp phần lớn hơn.</p>
+    <div class="tier"><div class="tier-head"><span>Từ 5.000.000 đ trở lên</span><b>3 lượt · 23.259.000 đ · 37,1%</b></div><div class="bar"><div class="bar-fill" style="width:37.1%"></div></div></div><div class="tier"><div class="tier-head"><span>Đúng 2.000.000 đ</span><b>3 lượt · 6.000.000 đ · 9,6%</b></div><div class="bar"><div class="bar-fill" style="width:9.6%"></div></div></div><div class="tier"><div class="tier-head"><span>Đúng 1.000.000 đ</span><b>13 lượt · 13.000.000 đ · 20,7%</b></div><div class="bar"><div class="bar-fill" style="width:20.7%"></div></div></div><div class="tier"><div class="tier-head"><span>600.000 – 800.000 đ</span><b>3 lượt · 2.200.000 đ · 3,5%</b></div><div class="bar"><div class="bar-fill" style="width:3.5%"></div></div></div><div class="tier"><div class="tier-head"><span>Đúng 500.000 đ</span><b>28 lượt · 14.000.000 đ · 22,3%</b></div><div class="bar"><div class="bar-fill" style="width:22.3%"></div></div></div><div class="tier"><div class="tier-head"><span>Dưới 500.000 đ</span><b>17 lượt · 4.200.000 đ · 6,7%</b></div><div class="bar"><div class="bar-fill" style="width:6.7%"></div></div></div>
+    <div class="note">Tổng: 67 lượt — 62.659.000 đ. Số liệu dựa trên 4 ảnh chụp bảng tính do nhóm cung cấp, đang đối chiếu sao kê.</div>
+  </section>
+
+  <section class="card">
+    <h2><span class="ico">🏆</span> Ân nhân ủng hộ từ 2.000.000 đ trở lên (tên đã che)</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Dòng</th><th>Tên hiển thị</th><th style="text-align:right">Số tiền (VND)</th></tr></thead>
+        <tbody><tr><td>53</td><td class="name">Ẩn danh</td><td class="amount">10.000.000</td></tr><tr><td>19</td><td class="name">N** P** Y** V**</td><td class="amount">8.259.000</td></tr><tr><td>29</td><td class="name">Ẩn danh</td><td class="amount">5.000.000</td></tr><tr><td>3</td><td class="name">Ẩn danh</td><td class="amount">2.000.000</td></tr><tr><td>9</td><td class="name">N** N** M** T**</td><td class="amount">2.000.000</td></tr><tr><td>49</td><td class="name">Ẩn danh</td><td class="amount">2.000.000</td></tr></tbody>
+      </table>
+    </div>
+    <div class="note">6 ân nhân này đóng góp 29.259.000 đ, chiếm 46,7% tổng thu. Xin được tôn trọng nguyện vọng giấu tên của một số ân nhân.</div>
+  </section>
+
+  <section class="card">
+    <h2><span class="ico">🧾</span> Danh sách ủng hộ chi tiết (tên đã được che)</h2>
+    <div class="toolbar">
+      <input id="tim-loc" type="search" placeholder="🔎 Tìm tên đã che, số tiền, nhóm nội dung...">
+      <select id="loc-nhom"><option value="">Tất cả nhóm nội dung</option></select>
+    </div>
+    <div class="table-wrap">
+      <table id="bang-ung-ho">
+        <thead><tr><th>STT</th><th>Dòng</th><th style="text-align:right">Số tiền (VND)</th><th>Tên hiển thị</th><th>Nhóm nội dung</th><th>Thời gian trong ảnh</th><th>Ghi chú</th></tr></thead>
+        <tbody><tr class="row"><td class="stt">1</td><td>2</td><td class="amount">100.000</td><td class="name">H** T** V**</td><td>Ủng hộ chung / lời nhắn</td><td>lúc 08:09:53</td><td>—</td></tr><tr class="row"><td class="stt">2</td><td>3</td><td class="amount">2.000.000</td><td class="name">Ẩn danh</td><td>Ủng hộ 200 hộ gia đình</td><td>lúc 08:13:55</td><td>—</td></tr><tr class="row"><td class="stt">3</td><td>4</td><td class="amount">1.000.000</td><td class="name">V** V** L**</td><td>Yêu cầu giấu tên</td><td>lúc 08:13:30</td><td>Xin giấu tên</td></tr><tr class="row"><td class="stt">4</td><td>5</td><td class="amount">500.000</td><td class="name">Ẩn danh</td><td>Ủng hộ 200 hộ gia đình</td><td>lúc 08:22:11</td><td>—</td></tr><tr class="row"><td class="stt">5</td><td>6</td><td class="amount">300.000</td><td class="name">Ẩn danh</td><td>Ủng hộ 200 hộ gia đình</td><td>lúc 08:22:37</td><td>—</td></tr><tr class="row"><td class="stt">6</td><td>7</td><td class="amount">500.000</td><td class="name">L** H** L**</td><td>Ủng hộ 200 hộ gia đình</td><td>lúc 08:27:59</td><td>—</td></tr><tr class="row"><td class="stt">7</td><td>8</td><td class="amount">500.000</td><td class="name">Ẩn danh</td><td>Ủng hộ vụ cháy</td><td>lúc 08:35:27</td><td>—</td></tr><tr class="row"><td class="stt">8</td><td>9</td><td class="amount">2.000.000</td><td class="name">N** N** M** T**</td><td>Ủng hộ chung / lời nhắn</td><td>lúc 08:40:59</td><td>—</td></tr><tr class="row"><td class="stt">9</td><td>10</td><td class="amount">1.000.000</td><td class="name">Ẩn danh</td><td>Ủng hộ vụ cháy tại Quezon/Manila</td><td>lúc 08:41:21</td><td>—</td></tr><tr class="row"><td class="stt">10</td><td>11</td><td class="amount">200.000</td><td class="name">Ẩn danh</td><td>Ủng hộ 200 hộ gia đình</td><td>lúc 08:44:55</td><td>—</td></tr><tr class="row"><td class="stt">11</td><td>12</td><td class="amount">800.000</td><td class="name">Ẩn danh</td><td>Ủng hộ vụ cháy</td><td>lúc 08:46:40</td><td>—</td></tr><tr class="row"><td class="stt">12</td><td>13</td><td class="amount">1.000.000</td><td class="name">Ẩn danh</td><td>Ủng hộ vụ cháy</td><td>lúc 08:53:42</td><td>—</td></tr><tr class="row"><td class="stt">13</td><td>14</td><td class="amount">500.000</td><td class="name">Ẩn danh</td><td>Ủng hộ chung / lời nhắn</td><td>lúc 09:14:33</td><td>—</td></tr><tr class="row"><td class="stt">14</td><td>15</td><td class="amount">500.000</td><td class="name">Ẩn danh</td><td>Ủng hộ chung / lời nhắn</td><td>lúc 09:18:05</td><td>—</td></tr><tr class="row"><td class="stt">15</td><td>16</td><td class="amount">200.000</td><td class="name">Ẩn danh</td><td>Ủng hộ vụ cháy</td><td>lúc 09:24:43</td><td>—</td></tr><tr class="row"><td class="stt">16</td><td>17</td><td class="amount">1.000.000</td><td class="name">B** Q** H**</td><td>Ủng hộ chung / lời nhắn</td><td>lúc 09:48:11</td><td>—</td></tr><tr class="row"><td class="stt">17</td><td>18</td><td class="amount">500.000</td><td class="name">Ẩn danh</td><td>Chuyển khoản (không ghi chú)</td><td>lúc 10:01:24</td><td>—</td></tr><tr class="row warn"><td class="stt">18</td><td>19</td><td class="amount">8.259.000</td><td class="name">N** P** Y** V**</td><td>Ủng hộ chung / lời nhắn</td><td>lúc 10:24:23</td><td>Đang đối chiếu</td></tr><tr class="row"><td class="stt">19</td><td>20</td><td class="amount">400.000</td><td class="name">Ẩn danh</td><td>Ủng hộ vụ cháy</td><td>lúc 10:39:07</td><td>—</td></tr><tr class="row"><td class="stt">20</td><td>21</td><td class="amount">500.000</td><td class="name">Ẩn danh</td><td>Chuyển khoản (không ghi chú)</td><td>lúc 10:45:58</td><td>—</td></tr><tr class="row"><td class="stt">21</td><td>22</td><td class="amount">500.000</td><td class="name">Ẩn danh</td><td>Ủng hộ chung / lời nhắn</td><td>lúc 11:03:55</td><td>—</td></tr><tr class="row"><td class="stt">22</td><td>23</td><td class="amount">400.000</td><td class="name">N** N** N**</td><td>Ủng hộ vụ cháy tại Quezon/Manila</td><td>lúc 11:16:31</td><td>—</td></tr><tr class="row"><td class="stt">23</td><td>24</td><td class="amount">500.000</td><td class="name">Ẩn danh</td><td>Ủng hộ chung / lời nhắn</td><td>lúc 11:21:19</td><td>—</td></tr><tr class="row"><td class="stt">24</td><td>25</td><td class="amount">500.000</td><td class="name">Ẩn danh</td><td>Ủng hộ vụ cháy</td><td>lúc 11:26:43</td><td>—</td></tr><tr class="row"><td class="stt">25</td><td>26</td><td class="amount">500.000</td><td class="name">Ẩn danh</td><td>Ủng hộ vụ cháy</td><td>lúc 11:38:28</td><td>—</td></tr><tr class="row"><td class="stt">26</td><td>27</td><td class="amount">500.000</td><td class="name">Ẩn danh</td><td>Ủng hộ vụ cháy tại Quezon/Manila</td><td>lúc 11:50:12</td><td>—</td></tr><tr class="row"><td class="stt">27</td><td>28</td><td class="amount">800.000</td><td class="name">H** N** H**</td><td>Ủng hộ chung / lời nhắn</td><td>lúc 11:54:45</td><td>—</td></tr><tr class="row"><td class="stt">28</td><td>29</td><td class="amount">5.000.000</td><td class="name">Ẩn danh</td><td>Ủng hộ 200 hộ gia đình</td><td>lúc 12:07:54</td><td>—</td></tr><tr class="row"><td class="stt">29</td><td>30</td><td class="amount">500.000</td><td class="name">Ẩn danh</td><td>Ủng hộ vụ cháy tại Quezon/Manila</td><td>lúc 12:17:56</td><td>—</td></tr><tr class="row"><td class="stt">30</td><td>31</td><td class="amount">300.000</td><td class="name">Ẩn danh</td><td>Ủng hộ chung / lời nhắn</td><td>lúc 12:23:07</td><td>—</td></tr><tr class="row"><td class="stt">31</td><td>32</td><td class="amount">500.000</td><td class="name">N** T** D** K**</td><td>Chuyển khoản</td><td>lúc 13:03:50</td><td>—</td></tr><tr class="row"><td class="stt">32</td><td>33</td><td class="amount">500.000</td><td class="name">H** D**</td><td>Ủng hộ chung / lời nhắn</td><td>lúc 13:16:17</td><td>—</td></tr><tr class="row"><td class="stt">33</td><td>34</td><td class="amount">400.000</td><td class="name">T** T** T** H**</td><td>Chuyển khoản</td><td>lúc 13:31:33</td><td>—</td></tr><tr class="row"><td class="stt">34</td><td>35</td><td class="amount">500.000</td><td class="name">Ẩn danh</td><td>Ủng hộ vụ cháy tại Quezon/Manila</td><td>lúc 14:02:23</td><td>—</td></tr><tr class="row"><td class="stt">35</td><td>36</td><td class="amount">1.000.000</td><td class="name">Ẩn danh</td><td>Ủng hộ vụ cháy tại Quezon/Manila</td><td>lúc 14:52:42</td><td>—</td></tr><tr class="row"><td class="stt">36</td><td>37</td><td class="amount">500.000</td><td class="name">Ẩn danh</td><td>Ủng hộ vụ cháy</td><td>lúc 16:13:13</td><td>—</td></tr><tr class="row"><td class="stt">37</td><td>38</td><td class="amount">500.000</td><td class="name">Ẩn danh</td><td>Ủng hộ chung / lời nhắn</td><td>lúc 16:17:19</td><td>—</td></tr><tr class="row"><td class="stt">38</td><td>39</td><td class="amount">200.000</td><td class="name">Ẩn danh</td><td>Ủng hộ vụ cháy tại Quezon/Manila</td><td>lúc 16:49:12</td><td>—</td></tr><tr class="row"><td class="stt">39</td><td>40</td><td class="amount">500.000</td><td class="name">Ẩn danh</td><td>Ủng hộ vụ cháy</td><td>lúc 17:09:06</td><td>—</td></tr><tr class="row"><td class="stt">40</td><td>41</td><td class="amount">1.000.000</td><td class="name">Ẩn danh</td><td>Ủng hộ chung / lời nhắn</td><td>lúc 17:20:34</td><td>—</td></tr><tr class="row"><td class="stt">41</td><td>42</td><td class="amount">200.000</td><td class="name">N** V** Y</td><td>Ủng hộ vụ cháy</td><td>lúc 17:50:42</td><td>—</td></tr><tr class="row"><td class="stt">42</td><td>43</td><td class="amount">200.000</td><td class="name">Ẩn danh</td><td>Ủng hộ 200 hộ gia đình</td><td>lúc 18:56:59</td><td>—</td></tr><tr class="row"><td class="stt">43</td><td>44</td><td class="amount">500.000</td><td class="name">Ẩn danh</td><td>Ủng hộ chung / lời nhắn</td><td>lúc 19:05:00</td><td>—</td></tr><tr class="row"><td class="stt">44</td><td>45</td><td class="amount">1.000.000</td><td class="name">Ẩn danh</td><td>Ủng hộ chung / lời nhắn</td><td>lúc 19:12:48</td><td>—</td></tr><tr class="row"><td class="stt">45</td><td>46</td><td class="amount">200.000</td><td class="name">Ẩn danh</td><td>Ủng hộ chung / lời nhắn</td><td>lúc 19:48:35</td><td>—</td></tr><tr class="row"><td class="stt">46</td><td>47</td><td class="amount">500.000</td><td class="name">L** T** L**</td><td>Chuyển khoản</td><td>lúc 20:14:57</td><td>—</td></tr><tr class="row"><td class="stt">47</td><td>48</td><td class="amount">500.000</td><td class="name">Ẩn danh</td><td>Ủng hộ vụ cháy tại Quezon/Manila</td><td>lúc 21:17:29</td><td>—</td></tr><tr class="row"><td class="stt">48</td><td>49</td><td class="amount">2.000.000</td><td class="name">Ẩn danh</td><td>Ủng hộ vụ cháy tại Quezon/Manila</td><td>lúc 21:37:53</td><td>—</td></tr><tr class="row"><td class="stt">49</td><td>50</td><td class="amount">500.000</td><td class="name">Ẩn danh</td><td>Ủng hộ vụ cháy tại Quezon/Manila</td><td>lúc 21:52:32</td><td>—</td></tr><tr class="row"><td class="stt">50</td><td>51</td><td class="amount">1.000.000</td><td class="name">Ẩn danh</td><td>Ủng hộ vụ cháy tại Quezon/Manila</td><td>lúc 22:05:23</td><td>—</td></tr><tr class="row"><td class="stt">51</td><td>52</td><td class="amount">600.000</td><td class="name">Ẩn danh</td><td>Ủng hộ vụ cháy tại Quezon/Manila</td><td>lúc 22:11:35</td><td>—</td></tr><tr class="row"><td class="stt">52</td><td>53</td><td class="amount">10.000.000</td><td class="name">Ẩn danh</td><td>Ủng hộ vụ cháy</td><td>lúc 22:17:14</td><td>—</td></tr><tr class="row"><td class="stt">53</td><td>54</td><td class="amount">1.000.000</td><td class="name">Ẩn danh</td><td>Ủng hộ chung / lời nhắn</td><td>lúc 22:35:46</td><td>—</td></tr><tr class="row"><td class="stt">54</td><td>55</td><td class="amount">500.000</td><td class="name">Ẩn danh</td><td>Ủng hộ chung / lời nhắn</td><td>ngày 21-3-2024 lúc 03:31:58</td><td>—</td></tr><tr class="row"><td class="stt">55</td><td>56</td><td class="amount">500.000</td><td class="name">N** T** G**</td><td>Ủng hộ chung / lời nhắn</td><td>—</td><td>—</td></tr><tr class="row"><td class="stt">56</td><td>57</td><td class="amount">1.000.000</td><td class="name">L** V** T**</td><td>Ủng hộ chung / lời nhắn</td><td>—</td><td>—</td></tr><tr class="row"><td class="stt">57</td><td>58</td><td class="amount">200.000</td><td class="name">Ẩn danh</td><td>Ủng hộ chung / lời nhắn</td><td>lúc 08:36:17</td><td>—</td></tr><tr class="row"><td class="stt">58</td><td>59</td><td class="amount">1.000.000</td><td class="name">Ẩn danh</td><td>Ủng hộ vụ cháy tại Quezon/Manila</td><td>lúc 10:50:27</td><td>—</td></tr><tr class="row"><td class="stt">59</td><td>60</td><td class="amount">500.000</td><td class="name">Ẩn danh</td><td>Ủng hộ chung / lời nhắn</td><td>lúc 12:09:29</td><td>—</td></tr><tr class="row"><td class="stt">60</td><td>61</td><td class="amount">200.000</td><td class="name">L** C** H**</td><td>Ủng hộ chung / lời nhắn</td><td>lúc 13:21:22</td><td>—</td></tr><tr class="row"><td class="stt">61</td><td>62</td><td class="amount">1.000.000</td><td class="name">Ẩn danh</td><td>Yêu cầu giấu tên</td><td>lúc 17:16:24</td><td>Xin giấu tên</td></tr><tr class="row"><td class="stt">62</td><td>63</td><td class="amount">300.000</td><td class="name">Ẩn danh</td><td>Chuyển khoản (không ghi chú)</td><td>lúc 18:09:56</td><td>—</td></tr><tr class="row"><td class="stt">63</td><td>64</td><td class="amount">500.000</td><td class="name">Ẩn danh</td><td>Ủng hộ chung / lời nhắn</td><td>lúc 19:44:51</td><td>—</td></tr><tr class="row"><td class="stt">64</td><td>65</td><td class="amount">200.000</td><td class="name">Ẩn danh</td><td>Ủng hộ vụ cháy tại Quezon/Manila</td><td>lúc 20:23:58</td><td>—</td></tr><tr class="row"><td class="stt">65</td><td>66</td><td class="amount">500.000</td><td class="name">Ẩn danh</td><td>Ủng hộ vụ cháy tại Quezon/Manila</td><td>lúc 22:20:28</td><td>—</td></tr><tr class="row"><td class="stt">66</td><td>67</td><td class="amount">200.000</td><td class="name">Ẩn danh</td><td>Ủng hộ vụ cháy tại Quezon/Manila</td><td>ngày 22-3-2024 lúc 14:47:09</td><td>—</td></tr><tr class="row"><td class="stt">67</td><td>68</td><td class="amount">1.000.000</td><td class="name">Ẩn danh</td><td>Ủng hộ vụ cháy tại Quezon/Manila</td><td>ngày 22-3-2024 lúc 14:47:46</td><td>—</td></tr></tbody>
+      </table>
+    </div>
+    <div class="note">Tên đã được che để bảo vệ quyền riêng tư. Dòng 19 đang được đối chiếu giữa 259.000 và 8.259.000; con số 8.259.000 dùng ở đây để khớp với tổng bảng gốc 62.659.000.</div>
+  </section>
+
+  <section class="card">
+    <h2><span class="ico">📱</span> GCash (đang đối chiếu)</h2>
+    <p class="lead">Hai danh sách GCash ghi nhận 47 lượt với tổng nhìn thấy 61.813. Đơn vị tiền tệ và tổng cuối cùng đang được xác nhận, chưa cộng vào tổng chuyển khoản chính.</p>
+    <details>
+      <summary>Xem chi tiết 47 lượt GCash (tên đã che sẵn)</summary>
+      <div class="table-wrap" style="margin-top:10px">
+        <table>
+          <thead><tr><th>STT</th><th>Nguồn ảnh</th><th>Tên (đã che)</th><th style="text-align:right">Số tiền</th><th>Ghi chú</th></tr></thead>
+          <tbody><tr><td class="stt">1</td><td>Ảnh 3</td><td class="name">T** H.</td><td class="amount">500</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">2</td><td>Ảnh 3</td><td class="name">VI*T D** N.</td><td class="amount">2.000</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">3</td><td>Ảnh 3</td><td class="name">MI*H NG*C V.</td><td class="amount">1.000</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">4</td><td>Ảnh 3</td><td class="name">HU*G P.</td><td class="amount">1.000</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">5</td><td>Ảnh 3</td><td class="name">L** V.</td><td class="amount">1.000</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">6</td><td>Ảnh 3</td><td class="name">L** CA*H LU**N</td><td class="amount">2.000</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">7</td><td>Ảnh 3</td><td class="name">NG*C LI*H N.</td><td class="amount">1.000</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">8</td><td>Ảnh 3</td><td class="name">T** TH**H HA*G</td><td class="amount">1.000</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">9</td><td>Ảnh 3</td><td class="name">T** MI*H HU**G</td><td class="amount">1.000</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">10</td><td>Ảnh 3</td><td class="name">S** T.</td><td class="amount">4.000</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">11</td><td>Ảnh 3</td><td class="name">Y** T.</td><td class="amount">500</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">12</td><td>Ảnh 3</td><td class="name">SU**G N.</td><td class="amount">5.000</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">13</td><td>Ảnh 4</td><td class="name">Uy** P.</td><td class="amount">1.000</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">14</td><td>Ảnh 4</td><td class="name">M*L.</td><td class="amount">2.000</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">15</td><td>Ảnh 4</td><td class="name">NG***N K** TH*</td><td class="amount">500</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">16</td><td>Ảnh 4</td><td class="name">HU*G S** L&gt;</td><td class="amount">500</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">17</td><td>Ảnh 4</td><td class="name">PH*M C**G MI*</td><td class="amount">1.000</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">18</td><td>Ảnh 4</td><td class="name">T** H* N.</td><td class="amount">500</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">19</td><td>Ảnh 4</td><td class="name">D** LO**G H.</td><td class="amount">2.000</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">20</td><td>Ảnh 4</td><td class="name">T** H* PH**G H</td><td class="amount">500</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">21</td><td>Ảnh 4</td><td class="name">T** V** PH**G N</td><td class="amount">4.000</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">22</td><td>Ảnh 4</td><td class="name">T** TH**H HU**</td><td class="amount">1.000</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">23</td><td>Ảnh 4</td><td class="name">YA**A P.</td><td class="amount">500</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">24</td><td>Ảnh 4</td><td class="name">T** N** TR**G T.</td><td class="amount">500</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">25</td><td>Ảnh 4</td><td class="name">TII TH*O D.</td><td class="amount">1.000</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">26</td><td>Ảnh 4</td><td class="name">TS*******G H.</td><td class="amount">2.000</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">27</td><td>Ảnh 4</td><td class="name">XU*N TR**G N.</td><td class="amount">2.000</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">28</td><td>Ảnh 4</td><td class="name">L* H** T** TH*O</td><td class="amount">1.000</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">29</td><td>Ảnh 4</td><td class="name">H** DU**G L</td><td class="amount">1.000</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">30</td><td>Ảnh 4</td><td class="name">T** A** T** D&gt;</td><td class="amount">1.000</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">31</td><td>Ảnh 4</td><td class="name">NG***N H** H**T</td><td class="amount">5.000</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">32</td><td>Ảnh 4</td><td class="name">GI**G B**H D.</td><td class="amount">2.000</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">33</td><td>Ảnh 4</td><td class="name">SA**Y C.</td><td class="amount">1.000</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">34</td><td>Ảnh 4</td><td class="name">NG*C TH**H TH</td><td class="amount">1.000</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">35</td><td>Ảnh 4</td><td class="name">B** NG*N T.</td><td class="amount">1.000</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">36</td><td>Ảnh 4</td><td class="name">T** A** P.</td><td class="amount">500</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">37</td><td>Ảnh 4</td><td class="name">T** T** TH**Y D.</td><td class="amount">1.000</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">38</td><td>Ảnh 4</td><td class="name">NG*C TH**H TR</td><td class="amount">1.313</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">39</td><td>Ảnh 4</td><td class="name">T** K** L.</td><td class="amount">1.000</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">40</td><td>Ảnh 4</td><td class="name">T** HO**N H.</td><td class="amount">1.000</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">41</td><td>Ảnh 4</td><td class="name">NG***N T.</td><td class="amount">500</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">42</td><td>Ảnh 4</td><td class="name">NG*C CH**N C.</td><td class="amount">1.000</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">43</td><td>Ảnh 4</td><td class="name">A K** T.</td><td class="amount">1.000</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">44</td><td>Ảnh 4</td><td class="name">AN**T P.</td><td class="amount">500</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">45</td><td>Ảnh 4</td><td class="name">T** CH**H C.</td><td class="amount">500</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">46</td><td>Ảnh 4</td><td class="name">JO**N DA**E L.</td><td class="amount">500</td><td>Đơn vị đang xác nhận</td></tr><tr><td class="stt">47</td><td>Ảnh 4</td><td class="name">QU**N T.</td><td class="amount">1.000</td><td>Đơn vị đang xác nhận</td></tr></tbody>
+        </table>
+      </div>
+    </details>
+  </section>
+
+  <section class="card">
+    <h2><span class="ico">🙏</span> Lời cảm ơn</h2>
+    <div class="thanks">
+      <p>Kính gửi quý ân nhân và quý vị hảo tâm,</p>
+      <p>Xin chân thành cảm ơn tất cả những người đã ghi tên, những người xin ẩn danh, và cả những lời chúc, lời cầu nguyện thầm lặng dành cho bà con vụ cháy tại Quezon / Manila. Mỗi sự sẻ chia hôm nay là một bát cơm ấm, một bàn tay nắm lấy bàn tay, và một dấu ấn của tình người.</p>
+      <p>Chúng tôi xin tạ ơn Chúa vì đã đặt để quý vị trên hành trình này, và xin ghi lòng tạc dạ tấm lòng của tất cả quý vị — dù mỗi người góp ít hay nhiều, dù thuộc tôn giáo hay hoàn cảnh nào, tất cả đều quý giá như nhau.</p>
+      <span class="verse">“Người cho đi cách vui lòng thì Đức Chúa Trời yêu mến.” — 2 Cô-rinh-tô 9:7</span>
+      <div class="lang">
+        <p><b>English:</b> To our kind-hearted friends, thank you for your love, generosity and prayers for the families affected by the fire in Quezon / Manila. “God loves a cheerful giver.” — 2 Corinthians 9:7</p>
+        <p><b>Tagalog:</b> Maraming salamat po sa inyong kabutihan at pagmamahal. Nawa'y pagpalain po tayo ng Panginoon.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2><span class="ico">🤝</span> Minh bạch &amp; cập nhật</h2>
+    <div class="grid2">
+      <ul class="clean">
+        <li>Dữ liệu lấy từ 4 ảnh chụp bảng tính do nhóm cung cấp.</li>
+        <li>Tên ủng hộ viên đã được che để bảo vệ quyền riêng tư.</li>
+        <li>Hai dòng có nguyện vọng xin giấu tên đã được tôn trọng.</li>
+        <li>Báo cáo này ghi nhận phần <b>đã thu</b>, chưa bao gồm phần đã chi / giải ngân.</li>
+      </ul>
+      <ul class="clean">
+        <li>Dòng 19 và đơn vị GCash đang được đối chiếu sao kê.</li>
+        <li>Mọi số liệu có thể được cập nhật khi có xác nhận mới.</li>
+        <li>Liên hệ: <a href="mailto:batcomnhanai@gmail.com">batcomnhanai@gmail.com</a></li>
+        <li>Facebook: <a href="https://www.facebook.com/Bowl4love" target="_blank" rel="noopener">facebook.com/Bowl4love</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+<footer>
+  Trang báo cáo công khai · Bát Cơm Nhân Ái – The Bowl For Love · Manila, Philippines<br>
+  Dữ liệu được che tên để bảo vệ quyền riêng tư. Cập nhật lúc 15/12/2026 19:38:51.
+</footer>
+<script>
+(function () {
+  const input = document.getElementById('tim-loc');
+  const select = document.getElementById('loc-nhom');
+  const rows = Array.from(document.querySelectorAll('#bang-ung-ho tbody tr'));
+  const groups = new Set();
+  rows.forEach(r => {
+    const td = r.children[4];
+    if (td) groups.add(td.textContent.trim());
+  });
+  Array.from(groups).sort().forEach(g => {
+    const o = document.createElement('option'); o.value = g; o.textContent = g; select.appendChild(o);
+  });
+  function loc() {
+    const q = (input.value || '').toLowerCase().trim();
+    const g = select.value;
+    rows.forEach(r => {
+      const text = r.textContent.toLowerCase();
+      const nhom = r.children[4] ? r.children[4].textContent.trim() : '';
+      const ok = (!q || text.includes(q)) && (!g || nhom === g);
+      r.style.display = ok ? '' : 'none';
+    });
+  }
+  input.addEventListener('input', loc);
+  select.addEventListener('change', loc);
+})();
+</script>
+</body>
+</html>
